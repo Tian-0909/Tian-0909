@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1100" height="306" viewBox="0 0 1100 306" role="img" aria-labelledby="title desc">
+  <title id="title">Tian Qin</title>
+  <desc id="desc">A red-sailed junk crosses a Hong Kong bay. For a moment an island hides it. Its sails are still red when it reappears farther along.</desc>
+  <style>
+    :root{--zenith:#a5d9ea;--mist:#fff0ce;--disc:#fffbdb;--ink:#103652;--far:#9abdc3;--mid:#619aab;--hill:#377f8d;--cliff:#195967;--pine:#103e52;--bay:#72b9bb;--sea:#206583;--foam:#e5fffa;--gold:#fff4bc;--reef:#12374e;--glow:#fff3ca}
+    @media(prefers-color-scheme:dark){
+      :root{--zenith:#0c1b3b;--mist:#df99a1;--disc:#ffedcb;--ink:#ffeed5;--far:#897e9e;--mid:#555981;--hill:#33496e;--cliff:#213759;--pine:#10223e;--bay:#686c93;--sea:#102e54;--foam:#bdd5ed;--gold:#ffceae;--reef:#09182e;--glow:#ffbf92}
+      #stars{opacity:1}#birds{opacity:.16}#beacon{opacity:1}
+    }
+    #voyage{transform:translate(370px,240px) scale(.86)}
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="var(--zenith)"/><stop offset=".88" stop-color="var(--mist)"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="var(--bay)"/><stop offset="1" stop-color="var(--sea)"/>
+    </linearGradient>
+    <radialGradient id="halo"><stop stop-color="var(--glow)" stop-opacity=".84"/><stop offset="1" stop-color="var(--glow)" stop-opacity="0"/></radialGradient>
+    <linearGradient id="silk" x2=".85" y2=".35"><stop stop-color="#ff8751"/><stop offset=".67" stop-color="#e3412a"/><stop offset="1" stop-color="#a72322"/></linearGradient>
+    <linearGradient id="rock" x2=".2" y2="1"><stop stop-color="var(--hill)"/><stop offset="1" stop-color="var(--pine)"/></linearGradient>
+    <path id="spark" d="M0 0l2 6 6 2-6 1-2 7-1-7-6-1 6-2Z"/>
+    <path id="gull" d="M0 2Q6-2 13 4Q19-3 29 0Q19 0 13 7Q8 2 0 2"/>
+    <path id="wave" d="M0 0h33l-12 1H7Zm55 3h62l-31 1zm94-4h29l-20 1zm47 6h19l-11 1zm-81 4h26l-7 1h-15zM21 13h43l-18 1z"/>
+    <pattern id="ripple" width="221" height="27" patternUnits="userSpaceOnUse">
+      <g fill="var(--foam)"><use xlink:href="#wave" y="3" opacity=".37"/><use xlink:href="#wave" transform="translate(215 22) scale(-.91 .54)" opacity=".51"/></g>
+    </pattern>
+    <path id="fin" d="M0 0Q-5-13-3-26L-10-56Q7-74 20-75Q37-35 30-8Z"/>
+    <g id="sail">
+      <use xlink:href="#fin" fill="url(#silk)"/>
+      <path d="M-8-55L23-67M-6-47L26-58M-4-38L29-49M-2-29L31-39M-3-20L32-29M-2-10L31-19" stroke="#772128" stroke-width="1.2"/>
+      <path d="M1-71L4 4" stroke="#58242e" stroke-width="1.5"/>
+    </g>
+    <clipPath id="edge"><rect width="1100" height="306" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <path d="M0 0H1100V205H0Z" fill="url(#sky)"/>
+    <circle cx="910" cy="108" r="223" fill="url(#halo)"/>
+    <circle cx="910" cy="108" r="51" fill="var(--disc)"/>
+    <g id="stars" fill="var(--disc)" opacity="0">
+      <use xlink:href="#spark" x="628" y="25"/><use xlink:href="#spark" transform="translate(386 42) scale(.64)"/><use xlink:href="#spark" transform="translate(988 34) scale(.6)"/>
+      <path d="M99 38h2v2h-2zM254 26h2v2h-2zM484 22h2v2h-2zM557 63h3v3h-3zM811 39h2v2h-2zM1040 70h3v3h-3zM752 54h2v2h-2zM180 47h2v2h-2zM329 63h2v2h-2z"/>
+    </g>
+    <g fill="var(--disc)" opacity=".55">
+      <path d="M534 87l56-3 45-2 21 2 112 3zm207-29 40-3 21 1 32 2zm119 55 85-5 37-3 28 2 80 3zm-838 87 46-3 25 2 44 1z"/>
+      <path d="M-20 47l78 2 22 2-100 1zm293 101 82-4 34 2 67 1z"/>
+    </g>
+    <g id="birds" fill="var(--pine)">
+      <use xlink:href="#gull" transform="translate(469 71) rotate(-12)"/>
+      <use xlink:href="#gull" transform="translate(505 58) scale(.72) rotate(13)"/>
+      <use xlink:href="#gull" transform="translate(517 79) scale(.52) rotate(-9)"/>
+    </g>
+    <!-- The coast in three planes -->
+    <path fill="var(--far)" d="M0 129l41 13 23 16 32 6 23 15 50 8 52 7 71-16 43-5 38-10 46-4 46-20 15 1 35-13 31 5 21-9 57 21 46 7 51 13 44 2 58-11 48 9 50-3 72-14 29 8 35-12 53-16 40 1v84H0Z"/>
+    <path fill="var(--mid)" d="M0 138l62 23 20-1 55 24 62 13h78l42-11 17-7 35 3 55-9 90-31 39 5 42-7 43 9 46 18 105 12 49-10 30 5 56 9 28-10 53-9 40-18 36-5 17-10v71H0Z"/>
+    <path fill="var(--hill)" d="M0 151l40 8 16 13 34 7 13 9 42 5 35 8h128l42-7 40 2 60-12 95-10 113 21 177-2 57-8 47 12 58-15 22-14 46-7 35-17v64H0Z"/>
+    <path fill="var(--cliff)" d="M0 162l25 12 21 4 14 8 19 2 25 12 22 3H0Zm1100 1-26 11-37 4-14 8-14 1-36 16h127z"/>
+    <path d="M0 201H1100V306H0Z" fill="url(#water)"/>
+    <path fill="var(--pine)" opacity=".36" d="M0 201h154l-63 3 38 3-83 3 60 3-56 4 23 2-73 5zm1100 0H964l62 4-35 3 73 4-52 4 37 3-12 4 63 1z"/>
+    <path fill="url(#ripple)" d="M0 201H1100V306H0Z"/>
+    <path fill="var(--gold)" opacity=".83" d="M872 201h81l-19 2-62-1zm-11 5 56-2 30 2-54 1zm19 3h58l-7 2-35-1zm-19 5 46-2 27 2zm36 3 55-1-18 2zm-21 4 38-1 13 2-54 1zm23 5 30-2 34 2-22 1zm-39 4 59-1-21 3zm28 6 40-2 21 2zm-29 3h36l-12 2zm46 3h58l-29 2zm-32 7h48l-15 3zm27 10h47l-28 2zm-42 11h55l-11 2zm48 13h72l-41 2zm-28 13h38l-29 2z"/>
+    <g id="voyage">
+      <path fill="var(--foam)" opacity=".8" d="M-131 3l67-2 27-3L61 0l-15 3Zm-5 4 46-2h52zm123-3h67l-29 2z"/>
+      <path id="reflection" fill="#bc3b24" fill-opacity=".61" d="M-43 4h84l-16 3-15-1-24 2zm8 7 35-2 31 2-36 2zm12 7 47-2 6 2-42 2zm-7 7 34-2 15 2zm22 9h33l-15 2z"/>
+      <g id="junk">
+        <path d="M-49-12L-7-112L51-9M-55-23L-35-78L9-7" fill="none" stroke="#3c3040" stroke-width=".9"/>
+        <path d="M-35-7V-79M-7-7V-114M29-7V-76" stroke="#3f2931" stroke-width="2"/>
+        <use xlink:href="#sail" transform="translate(-36 -24) scale(.7)"/>
+        <use xlink:href="#sail" transform="translate(-8 -21) scale(1.1 1.17)"/>
+        <use xlink:href="#sail" transform="translate(29 -16) scale(.66 .76)"/>
+        <path fill="#f1482f" d="M-7-114l-23-4 5 5-5 3 23 1z"/>
+        <path fill="#3c3033" d="M-58-18l23 3 1-7 28 1 8 10 35 1 22-7-13 13-9 4h-72l-16-8Z"/>
+        <path fill="#ffc580" d="M-30-19h5v4h-5zm8 0h5v4h-5zm8 0h4v4h-4zM-51-12l16 3 66 2 19-4-12 5-74-1z"/>
+      </g>
+    </g>
+    <!-- Foreground occluder and lighthouse -->
+    <path fill="var(--pine)" opacity=".58" d="M487 255l109-4h206l39 5-83 5 33 4-157 2 111 5-63 1-70 5-32-3 45-4-70-5 32-2z"/>
+    <g transform="translate(730 90)">
+      <path fill="#f7e7ca" d="M-11 62l6-54H5l6 54z"/>
+      <path fill="#bd4936" d="M-7 25H7l1 10H-8Z"/>
+      <path fill="var(--pine)" opacity=".35" d="M-11 62l6-54h5v54z"/>
+      <path fill="var(--pine)" d="M-9 9H9v3H-9zM-6 9V0l6-5 6 5v9z"/>
+      <path fill="#fff3bd" d="M-4 1h8v6h-8z"/>
+      <circle id="beacon" cy="4" r="26" fill="url(#halo)" opacity="0"/>
+    </g>
+    <path fill="url(#rock)" d="M493 254l26-13 11-1 16-26 7-3 5-14 11-4 12-22 9-2 6-16 8-3 6-21 15-6 7-10 11-1 10-8 13 3 5-4 18 9 4 8 14 4 7 10 22 2 13 9 8 21 17 7 6 20 13 7 12 23 14 4 11 15 18 4 6 9Z"/>
+    <path fill="var(--cliff)" d="M530 245l43-40 27-19 12-35 35-21-20 32-10 34 29-35 28-14 10-22 17 10-17 26 8 17 35-31 22 13 3 30 40 47 17 14Z"/>
+    <path fill="var(--pine)" d="M492 254l28-13 38-11 16-12 16-6 9-16 11-3 5-7 12-1 15-13 11 1 7-9 5 1 10-13 7 7 9-3 9 11 12 3 4 9 12-2 9 12 9 2 14 15 6-2 17 12 20 5 11 18 22 6 15 11H484Z"/>
+    <path fill="var(--reef)" d="M477 255l15-4 19-1 29-12 19 1 5-6 11 1 28-23 10 4 13-8 9 8 16-8 19 10 8-8 16 3 16-9 9 6 7-3 6 5 17-3 8 7 21 8 12 13 20 5 9 7 20 2 19 7Z"/>
+    <path fill="var(--gold)" opacity=".25" d="M754 166l17 9 6 20 13 7 13 23 13 4 11 15-17-13-13-3-11-21-16-7z"/>
+    <g fill="var(--foam)"><use xlink:href="#wave" x="463" y="257"/><use xlink:href="#wave" x="688" y="258"/><use xlink:href="#wave" transform="translate(4 283) scale(1.6 1)" opacity=".63"/></g>
+    <!-- Name and seal -->
+    <text x="54" y="123" fill="var(--ink)" font-family="Georgia,'Times New Roman',serif" font-size="96" letter-spacing="-4" textLength="328" lengthAdjust="spacingAndGlyphs">Tian Qin</text>
+    <g transform="translate(402 63)">
+      <rect width="31" height="61" rx="5" fill="#c2372a"/>
+      <g fill="none" stroke="#fff2d5" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M7 8h17M8 12h15M5 16h21M16 5Q15 16 5 22M19 16l7 6M12 20l7-1M10 23h11M15.5 20v8M14 23l-6 5M17 23l6 5"/>
+        <path d="M7 36h17M5 44h21M15.5 36q0 15-10 20M16 45q2 7 10 11"/>
+      </g>
+    </g>
+  </g>
+</svg>
